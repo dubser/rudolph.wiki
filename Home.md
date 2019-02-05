@@ -2,6 +2,7 @@ Ce projet a évolué vers un arduino Nano. Pour des considérations de cout j'ai
 
 
 # Installation de l'arduino
-[SunFounder](http://wiki.sunfounder.cc/index.php?title=Install_Arduino_Software#For_Linux_Users) For Linux Users 
-/home/$USER/arduino-1.8.8/install.sh  
+En utilisant la documentatio de 
+[SunFounder](http://wiki.sunfounder.cc/index.php?title=Install_Arduino_Software#For_Linux_Users)   
+
 sudo usermod -a -G root  $USER  
